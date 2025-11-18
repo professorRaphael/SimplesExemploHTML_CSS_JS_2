@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Holocron Galáctico - Contato</title>
+  <link rel="stylesheet" href="../style/style.css" />
+</head>
+<body>
+<div class="wrapper">
+  <header>
+    <nav class="navbar">
+      <a href="index.html" class="logo">
+        <div class="logo-icon"></div>
+        <div>
+          <div class="logo-text-main">Holocron</div>
+          <div class="logo-text-sub">Arquivos da galáxia</div>
+        </div>
+      </a>
+
+      <button class="nav-toggle" aria-label="Abrir menu">
+        <div class="nav-toggle-line"></div>
+      </button>
+
+      <ul class="nav-links">
+        <li><a href="index.html">Início</a></li>
+        <li><a href="personagens.html">Personagens</a></li>
+        <li><a href="planetas.html">Planetas</a></li>
+        <li><a href="naves.html">Naves</a></li>
+        <li><a href="cronologia.html">Cronologia</a></li>
+        <li><a href="contato.html">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h1 class="section-title">Contato</h1>
+      <p class="section-subtitle">
+        Esta página simula um formulário de contato. No JavaScript,
+        estamos apenas mostrando um alerta ao enviar. Você pode integrar
+        com backend ou serviço de e-mail depois.
+      </p>
+
+      <form id="contact-form" class="form">
+        <div class="form-group">
+          <label class="form-label" for="nome">Nome</label>
+          <input class="form-input" type="text" id="nome" name="nome" required />
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="email">E-mail</label>
+          <input class="form-input" type="email" id="email" name="email" required />
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="lado">Seu lado</label>
+          <select class="form-input" id="lado" name="lado">
+            <option value="luz">Lado da Luz</option>
+            <option value="sombra">Lado Sombrio</option>
+            <option value="equilibrio">Equilíbrio</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="mensagem">Mensagem</label>
+          <textarea class="form-textarea" id="mensagem" name="mensagem" required></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Enviar mensagem</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <span>Holocron Galáctico • Contato</span>
+      <span>Que a Força esteja com o seu formulário.</span>
+    </div>
+  </footer>
+</div>
+
+<script src="../script/script.js"></script>
+</body>
+</html>
